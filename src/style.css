@@ -1,0 +1,76 @@
+.container{
+    padding: 0;
+    margin: 0;
+}
+.navbar{
+    display: flex;
+    align-items: center;
+    background-color: black;
+    color: white;
+    justify-content: space-between;
+    padding-left: 2vw;
+    padding-right: 2vw;
+    
+
+}
+.navbar ul{
+    display: flex;
+    list-style-type: none;
+    gap: 4vw;
+}
+.navbar li{
+    cursor: pointer;
+}
+.navbar a{
+    text-decoration: none;
+    color: white;
+}
+.navbar li:hover{
+    text-decoration: underline;
+}
+
+.Searchbar{
+    margin-top: 3vw;
+    display: flex;
+    justify-content: center;
+}
+.Searchbar input{
+    width: 70vw;
+    padding: 1vw;
+    border: solid 1.5px black;
+    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+}
+
+.product{
+    margin-top: 3vw;
+    display: flex;
+    justify-content: center;
+    gap: 2vw;
+}
+.product__list{
+    border: solid black 2px;
+    width: fit-content;
+    height: fit-content;
+    padding: 2vw;
+    text-align: center;
+}
+.product__list img{
+    width: 20vw;
+    height: 20vw;
+}
+.aboutus{
+    margin-top: 3vw;
+    text-align: center;
+}
+
+.contact{
+    padding: 20px;
+
+}
+
+/*Step 37 select footer and set bg col and text align center*/
+footer{
+    background-color: black;
+    color: white;
+    text-align: center;
+}
